@@ -1,0 +1,6 @@
+drone_id,model,drone_type,max_payload_g,base_range_km
+DRN-01,Quadcopter QX-4 Courier,QX-4,2000,24.0
+DRN-02,Quadcopter QX-4 Courier,QX-4,2000,24.0
+DRN-03,Hexacopter HX-6 Heavy,HX-6,3000,40.0
+DRN-04,Hexacopter HX-6 Heavy,HX-6,3000,40.0
+DRN-05,VTOL FW-2 Long Range,FW-2,1500,45.0

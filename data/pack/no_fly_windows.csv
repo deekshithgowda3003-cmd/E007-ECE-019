@@ -1,0 +1,4 @@
+window_id,zone_id,start_time,end_time,reason
+NFW-01,ZN-HAL,2026-10-20 09:30:00,2026-10-20 10:30:00,Airport approach - scheduled arrivals bank
+NFW-02,ZN-VID,2026-10-20 12:00:00,2026-10-20 13:30:00,VIP movement
+NFW-03,ZN-HAL,2026-10-20 16:00:00,2026-10-20 16:45:00,Airport approach - evening arrivals bank

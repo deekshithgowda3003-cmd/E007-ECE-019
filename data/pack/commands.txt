@@ -1,0 +1,8 @@
+# ECE-019 command file - load masters, process the day's mission requests in file order, then print
+LOAD_DRONES|drones.csv
+LOAD_BATTERIES|batteries.csv
+LOAD_ZONES|zones.csv
+LOAD_NO_FLY|no_fly_windows.csv
+PROCESS_MISSIONS|missions.csv
+PRINT_DECISIONS
+BATTERY_REPORT|2026-10-20
